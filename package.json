@@ -1,0 +1,18 @@
+{
+  "name": "nodejs-test-env",
+  "version": "1.0.0",
+  "description": "Micro-app for SAST/CI benchmarking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "lodash": "4.17.4"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.0"
+  }
+}
